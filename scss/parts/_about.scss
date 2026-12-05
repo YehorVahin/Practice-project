@@ -1,0 +1,33 @@
+@use "../vars" as *;
+.about {
+  background-color: $footer-bg;
+  margin: 96px 120px;
+  display: flex;
+  gap: 48px;
+  padding: 64px 120px 64px 64px;
+  &__info {
+    max-width: 484px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  &__title {
+    font-size: 24px;
+    line-height: 120%;
+    color: $dark-text-color;
+    letter-spacing: -2%;
+    margin: 0;
+  }
+  &__subtitle {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 120%;
+    margin: 0;
+  }
+  &__description {
+    font-size: 16px;
+    line-height: 140%;
+    font-weight: 400;
+    margin: 0;
+  }
+}

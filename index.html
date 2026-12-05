@@ -10,7 +10,7 @@
     <header class="header">
       <strong class="header__logo"> Сергій Шевченко </strong>
       <nav class="header_menu">
-        <ul class="menu__list">
+        <ul class="menu">
           <li class="menu__item">
             <a href="#" class="menu__link">Про мене</a>
           </li>
@@ -31,24 +31,28 @@
       <button class="button">Записатися на консультацію</button>
     </header>
     <main class="main">
-      <section class="hero container">
-        <h1 class="hero__title">Простір, де можна видихнути</h1>
-        <p class="hero__description">
-          Психологічна підтримка для дорослих у Харкові — очно та онлайн.
-          Конфіденційно, дбайливо, без осуду.
-        </p>
-        <div class="hero__buttons">
-          <button class="secondary__button">Дізнатися більше</button>
-          <button class="button">Записатися на консультацію</button>
+      <section class="hero">
+        <div class="hero__container container">
+          <h1 class="hero__title">Простір, де можна видихнути</h1>
+          <p class="hero__description">
+            Психологічна підтримка для дорослих у Харкові — очно та онлайн.
+            Конфіденційно, дбайливо, без осуду.
+          </p>
+          <div class="hero__buttons">
+            <button class="secondary__button">Дізнатися більше</button>
+            <button class="button">Записатися на консультацію</button>
+          </div>
         </div>
       </section>
       <section class="about container">
         <img src="img/hero_image.png" alt="" class="about__image" />
         <div class="about__info">
-          <h2 class="about__title">
-            Простір, де важлива кожна деталь вашої історії
-          </h2>
-          <h3 class="about__subtitle">Про мене</h3>
+          <div class="titles">
+            <h2 class="about__title">
+              Простір, де важлива кожна деталь вашої історії
+            </h2>
+            <p class="about__subtitle">Про мене</p>
+          </div>
           <p class="about__description">
             Мене звати Сергій Шевченко, я практикуючий психолог у Харкові з
             понад 8-річним досвідом роботи з дорослими. Працюю в інтегративному
@@ -56,9 +60,9 @@
             орієнтований на травму.
           </p>
           <p class="about__description">
-            Кожна консультація — це конфіденційний простір без осуду, де можна
-            говорити відкрито. Приймаю очно в Харкові та онлайн — для клієнтів з
-            будь-якої точки світу.
+            Кожна консультація — це конфіденційний простір без осуду, <br />де
+            можна говорити відкрито. Приймаю очно в Харкові та онлайн — для
+            клієнтів з будь-якої точки світу.
           </p>
         </div>
       </section>
@@ -103,53 +107,148 @@
           </div>
         </div>
       </section>
-      <section class="reviews">
+      <section class="reviews container">
         <h3 class="reviews__title">Що кажуть клієнти</h3>
         <p class="reviews__subtitle">Відгуки</p>
-        <ul class="reviews__list">
-          <li class="reviews__item">
+        <div class="reviews__list">
+          <article class="reviews__item">
             <h3 class="reviews__item-title">
               «Вперше за довгий час відчула, що мене справді чують. Дуже дякую
               за підтримку і спокій, які приносить кожна сесія.»
             </h3>
-            <div class="reviewer__info">
-              <img src="img/avatar.png" alt="" class="reviewer__info-image" />
-              <p class="reviewer__info-name">Олена, 34 роки</p>
-              <p class="reviewer__info-description">
+            <div class="reviewer">
+              <img src="img/avatar.png" alt="" class="reviewer__avatar" />
+              <p class="reviewer__name">Олена, 34 роки</p>
+              <p class="reviewer__description">
                 Клієнтка, індивідуальна терапія
               </p>
             </div>
-          </li>
-          <li class="reviews__item">
+          </article>
+          <article class="reviews__item">
             <h3 class="reviews__item-title">
               «Сергій вміє створити атмосферу довіри з перших хвилин. Ми нарешті
               навчились чути одне одного.»
             </h3>
-            <div class="reviewer__info">
-              <img src="img/avatar.png" alt="" class="reviewer__info-image" />
-              <p class="reviewer__info-name">Марина та Ігор</p>
-              <p class="reviewer__info-description">
-                Клієнти, консультації для пар
-              </p>
+            <div class="reviewer">
+              <img src="img/avatar.png" alt="" class="reviewer__avatar" />
+              <p class="reviewer__name">Марина та Ігор</p>
+              <p class="reviewer__description">Клієнти, консультації для пар</p>
             </div>
-          </li>
-          <li class="reviews__item">
+          </article>
+          <article class="reviews__item">
             <h3 class="reviews__item-title">
               «Онлайн-формат виявився дуже зручним. Відчуваю менше тривоги і
               більше впевненості у щоденних справах.»
             </h3>
-            <div class="reviewer__info">
-              <img src="img/avatar.png" alt="" class="reviewer__info-image" />
-              <p class="reviewer__info-name">Дмитро, 28 років</p>
-              <p class="reviewer__info-description">Клієнт, онлайн-сесії</p>
+            <div class="reviewer">
+              <img src="img/avatar.png" alt="" class="reviewer__avatar" />
+              <p class="reviewer__name">Дмитро, 28 років</p>
+              <p class="reviewer__description">Клієнт, онлайн-сесії</p>
             </div>
-          </li>
-        </ul>
+          </article>
+        </div>
       </section>
-      <section class="questions container">
-        <h2 class="questions__title">Часті запитання</h2>
-        <p class="questions__subtitle">Питання</p>
+      <section class="faq container">
+        <h2 class="faq__title">Часті запитання</h2>
+        <p class="faq__subtitle">Питання</p>
+        <details class="faq__item" name="faq" open>
+          <summary class="faq__question">
+            Як проходить перша консультація?
+          </summary>
+          <p class="faq__answer">
+            Перша зустріч триває 50 хвилин. Ми обговорюємо ваш запит,
+            знайомимось і визначаємо, як я можу бути корисним. Жодного тиску —
+            тільки спокійна розмова.
+          </p>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary class="faq__question">Чи це конфіденційно?</summary>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary class="faq__question">Онлайн чи очно?</summary>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary class="faq__question">Скільки коштує консультація?</summary>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary class="faq__question">
+            Скільки триває робота з психологом?
+          </summary>
+        </details>
+      </section>
+      <section class="consultation">
+        <div class="container">
+          <div class="consultation__text">
+            <h2 class="consultation__title">Готові зробити перший крок?</h2>
+            <p class="consultation__discription">
+              Залишились питання чи хочете записатись? Пишіть або телефонуйте —
+              відповім особисто протягом дня.
+            </p>
+          </div>
+          <div class="consultation__button">
+            <button class="button">Записатися на консультацію</button>
+            <ul class="consultation__links">
+              <li class="consultation__item">
+                <a href="">+380 XX XXX XX XX</a>
+              </li>
+              <li class="consultation__item">
+                Telegram: <a href="">@shevchenko_psy</a>
+              </li>
+              <li class="consultation__item">Харків, Україна</li>
+            </ul>
+          </div>
+        </div>
       </section>
     </main>
+    <footer class="footer">
+      <div class="footer__links">
+        <h3 class="footer__title">Сергій Шевченко</h3>
+        <ul class="footer__links-list">
+          <li class="footer__links-item">
+            <a href="#"><img src="img/x-logo.svg" alt="" /></a>
+          </li>
+          <li class="footer__links-item">
+            <a href="#"><img src="img/instagram.svg" alt="" /></a>
+          </li>
+          <li class="footer__links-item">
+            <a href="#"><img src="img/youtube.svg" alt="" /></a>
+          </li>
+          <li class="footer__links-item">
+            <a href="#"><img src="img/linkedIn.svg" alt="" /></a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer__nav">
+        <h3 class="footer__nav-title">Навігація</h3>
+        <ul class="footer__nav-list">
+          <li class="footer__nav-item"><a href="#">Про мене</a></li>
+          <li class="footer__nav-item"><a href="#">Послуги</a></li>
+          <li class="footer__nav-item"><a href="#">Відгуки</a></li>
+          <li class="footer__nav-item"><a href="#">Питання</a></li>
+          <li class="footer__nav-item"><a href="#">Контакти</a></li>
+        </ul>
+      </div>
+      <div class="footer__services">
+        <h3 class="footer__services-title">Послуги</h3>
+        <ul class="footer__services-list">
+          <li class="footer__services-item">Індивідуальна терапія</li>
+          <li class="footer__services-item">Консультації для пар</li>
+          <li class="footer__services-item">Онлайн-сесії</li>
+          <li class="footer__services-item">Тривога та стрес</li>
+        </ul>
+      </div>
+      <div class="footer__contacts">
+        <h3 class="footer__contacts-title">Контакти</h3>
+        <ul class="footer__contacts-list">
+          <li class="footer__contacts-item">
+            <a href="#">+380 XX XXX XX XX</a>
+          </li>
+          <li class="footer__contacts-item">
+            Telegram: <a href="#">@shevchenko_psy</a>
+          </li>
+          <li class="footer__contacts-item">Харків, Україна</li>
+        </ul>
+      </div>
+    </footer>
   </body>
 </html>

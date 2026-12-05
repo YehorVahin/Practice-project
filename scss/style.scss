@@ -1,3 +1,9 @@
 @use "normalize";
 @use "vars";
 @use "global";
+
+@use "parts/header";
+@use "parts/hero";
+@use "parts/about";
+@use "parts/services";
+@use "parts/reviews";

@@ -314,5 +314,170 @@ template {
   font-style: normal;
   font-display: swap;
 }
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  color: #70796f;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.button {
+  padding: 12px;
+  background-color: #55735f;
+  border: 1px solid #5c7a66;
+  border-radius: 8px;
+  color: #faf9f4;
+  cursor: pointer;
+}
+
+.secondary__button {
+  padding: 12px;
+  background-color: #e3ddc9;
+  border: 1px solid #70796f;
+  border-radius: 8px;
+  font-weight: 400;
+  font-size: 16px;
+  color: #2f3a32;
+  cursor: pointer;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 26px 24px;
+}
+.header__logo {
+  font-size: 16px;
+  color: #2f3a32;
+  line-height: 140%;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+}
+.menu__link {
+  font-size: 14px;
+  color: #70796f;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px;
+}
+
+.active {
+  color: #2f3a32;
+}
+
+.hero {
+  background-color: #eff0e7;
+  padding: 96px 120px;
+}
+.hero__container {
+  background-color: #e3ddc9;
+  text-align: center;
+}
+.hero__title {
+  font-size: 72px;
+  line-height: 120%;
+  color: #2f3a32;
+  padding-top: 160px;
+}
+.hero__description {
+  font-size: 32px;
+  line-height: 120%;
+  color: #70796f;
+}
+.hero__buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  padding-bottom: 160px;
+}
+
+.about {
+  background-color: #f5f3ee;
+  margin: 96px 120px;
+  display: flex;
+  gap: 48px;
+  padding: 64px 120px 64px 64px;
+}
+.about__info {
+  max-width: 484px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.about__title {
+  font-size: 24px;
+  line-height: 120%;
+  color: #2f3a32;
+  letter-spacing: -2%;
+  margin: 0;
+}
+.about__subtitle {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 120%;
+  margin: 0;
+}
+.about__description {
+  font-size: 16px;
+  line-height: 140%;
+  font-weight: 400;
+  margin: 0;
+}
+
+.services {
+  padding: 96px 24px;
+  text-align: center;
+}
+.services__list {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+.services__item {
+  text-align: left;
+  max-width: 336px;
+  background-color: #f5f3ee;
+  border: 1px solid #ddd6c4;
+  border-radius: 8px;
+  padding: 24px;
+}
+.services__item-title {
+  font-size: 24px;
+  color: #2f3a32;
+  line-height: 120%;
+  letter-spacing: -2%;
+  font-weight: 600;
+}
+.services__item-description {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 140%;
+  max-width: 288px;
+}
+
+.reviews {
+  background-color: #f5f3ee;
+  padding: 64px;
+}
+.reviews__list {
+  display: flex;
+  justify-content: space-between;
+}
+.reviews__item {
+  max-width: 325px;
+}
+
+.reviewer__info {
+  display: grid;
+  grid-template-columns: auto 1fr;
+}
 
 /*# sourceMappingURL=style.css.map */

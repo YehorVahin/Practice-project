@@ -1,0 +1,26 @@
+@use "../vars" as *;
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 26px 24px;
+  &__logo {
+    font-size: 16px;
+    color: $dark-text-color;
+    line-height: 140%;
+  }
+}
+.menu {
+  display: flex;
+  list-style: none;
+  &__link {
+    font-size: 14px;
+    color: $border-color;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px;
+  }
+}
+.active {
+  color: $dark-text-color;
+}

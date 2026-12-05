@@ -1,3 +1,5 @@
+@use "vars" as *;
+
 @font-face {
   font-family: Impact, sans-serif;
   src: url(../fonts/Inter-VariableFont_opsz\,wght.woff2);
@@ -7,4 +9,29 @@
 }
 body {
   font-family: $font-text;
+  box-sizing: border-box;
+  background-color: $main-bg;
+  color: $border-color;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.button {
+  padding: 12px;
+  background-color: $button-bg;
+  border: 1px solid $dark-border-color;
+  border-radius: 8px;
+  color: $button-text-color;
+  cursor: pointer;
+}
+.secondary__button {
+  padding: 12px;
+  background-color: $tertiari-bg;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  font-weight: 400;
+  font-size: 16px;
+  color: $dark-text-color;
+  cursor: pointer;
 }

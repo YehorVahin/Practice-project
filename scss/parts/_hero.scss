@@ -1,0 +1,26 @@
+@use "../vars" as *;
+.hero {
+  background-color: $secondary-bg;
+  padding: 96px 120px;
+  &__container {
+    background-color: $tertiari-bg;
+    text-align: center;
+  }
+  &__title {
+    font-size: 72px;
+    line-height: 120%;
+    color: $dark-text-color;
+    padding-top: 160px;
+  }
+  &__description {
+    font-size: 32px;
+    line-height: 120%;
+    color: $border-color;
+  }
+  &__buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    padding-bottom: 160px;
+  }
+}

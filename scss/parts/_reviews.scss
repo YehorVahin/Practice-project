@@ -1,0 +1,16 @@
+@use "../vars" as *;
+.reviews {
+  background-color: $footer-bg;
+  padding: 64px;
+  &__list {
+    display: flex;
+    justify-content: space-between;
+  }
+  &__item {
+    max-width: 325px;
+  }
+}
+.reviewer__info {
+  display: grid;
+  grid-template-columns: auto 1fr;
+}
