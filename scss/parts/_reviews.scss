@@ -1,6 +1,7 @@
 @use "../vars" as *;
 .reviews {
   background-color: $footer-bg;
+  margin: 96px 120px;
   padding: 64px;
   &__list {
     display: flex;
@@ -10,7 +11,28 @@
     max-width: 325px;
   }
 }
-.reviewer__info {
+.reviewer {
   display: grid;
   grid-template-columns: auto 1fr;
+  column-gap: 20px;
+  align-items: start;
+  max-width: 277px;
+  &__avatar {
+    grid-row: 1 / span 2;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+}
+.reviewer__name,
+.reviewer__role {
+  grid-column: 2;
+  margin: 0;
+  font-size: 16px;
+  line-height: 140%;
+}
+.reviewer__name {
+  font-weight: 600;
+  color: $border-color;
 }

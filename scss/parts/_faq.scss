@@ -1,0 +1,53 @@
+@use "../vars" as *;
+.faq {
+  padding: 64px 0 64px 0;
+  background-color: $footer-bg;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  &__item {
+    background: #ebe6db;
+    border: 1px solid #ddd6c4;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    max-width: 640px;
+    width: 100%;
+  }
+  &__item[open] {
+    background: #f4f2ec;
+  }
+  &__title {
+    font-size: 16px;
+    line-height: 140%;
+    font-weight: 600;
+  }
+  &__question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+  }
+  &__question::-webkit-details-marker {
+    display: none;
+  }
+  &__question::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.2s;
+  }
+  &__answer {
+    margin: 0;
+    padding: 0 16px 16px;
+    font-size: 16px;
+    line-height: 140%;
+    vertical-align: middle;
+    font-weight: 400;
+  }
+}

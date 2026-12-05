@@ -435,6 +435,9 @@ body {
 .services {
   padding: 96px 24px;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
 }
 .services__list {
   display: flex;
@@ -465,6 +468,7 @@ body {
 
 .reviews {
   background-color: #f5f3ee;
+  margin: 96px 120px;
   padding: 64px;
 }
 .reviews__list {
@@ -475,9 +479,120 @@ body {
   max-width: 325px;
 }
 
-.reviewer__info {
+.reviewer {
   display: grid;
   grid-template-columns: auto 1fr;
+  column-gap: 20px;
+  align-items: start;
+  max-width: 277px;
+}
+.reviewer__avatar {
+  grid-row: 1/span 2;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.reviewer__name,
+.reviewer__role {
+  grid-column: 2;
+  margin: 0;
+  font-size: 16px;
+  line-height: 140%;
+}
+
+.reviewer__name {
+  font-weight: 600;
+  color: #70796f;
+}
+
+.faq {
+  padding: 64px 0 64px 0;
+  background-color: #f5f3ee;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.faq__item {
+  background: #ebe6db;
+  border: 1px solid #ddd6c4;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  max-width: 640px;
+  width: 100%;
+}
+.faq__item[open] {
+  background: #f4f2ec;
+}
+.faq__title {
+  font-size: 16px;
+  line-height: 140%;
+  font-weight: 600;
+}
+.faq__question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.faq__question::-webkit-details-marker {
+  display: none;
+}
+.faq__question::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.2s;
+}
+.faq__answer {
+  margin: 0;
+  padding: 0 16px 16px;
+  font-size: 16px;
+  line-height: 140%;
+  vertical-align: middle;
+  font-weight: 400;
+}
+
+.consultation {
+  background-color: #55735f;
+  text-align: center;
+  padding: 256px 184px 96px 184px;
+  color: #faf9f4;
+}
+.consultation__title {
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: -3%;
+}
+.consultation__description {
+  font-size: 32px;
+  font-weight: 400;
+  align-items: center;
+  line-height: 120%;
+}
+.consultation__button {
+  margin-top: 184px;
+}
+.consultation__links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.consultation__item a {
+  text-decoration: none;
+  color: #faf9f4;
+}
+
+.consultation__button.button {
+  background-color: #e3ddc9;
 }
 
 /*# sourceMappingURL=style.css.map */
