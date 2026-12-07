@@ -2,6 +2,9 @@
 @use "vars";
 @use "global";
 
+@use "media/tablets";
+@use "media/mobiles";
+
 @use "parts/header";
 @use "parts/hero";
 @use "parts/about";
