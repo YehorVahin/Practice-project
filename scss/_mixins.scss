@@ -1,0 +1,21 @@
+@use "vars" as *;
+@mixin list-style {
+  list-style: none;
+  gap: 12px;
+  padding: 0;
+}
+@mixin footer-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 140%;
+  color: $dark-text-color;
+  padding-bottom: 16px;
+}
+@mixin footer-links {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 140%;
+  color: $dark-text-color;
+  vertical-align: middle;
+  text-decoration: none;
+}

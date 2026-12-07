@@ -1,9 +1,24 @@
 @use "vars" as *;
 
 @font-face {
-  font-family: Impact, sans-serif;
-  src: url(../fonts/Inter-VariableFont_opsz\,wght.woff2);
+  font-family: "Inter 24pt";
+  src: url("..//fonts/inter/Inter24pt-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter 24pt";
+  src: url("..//fonts/inter/Inter24pt-SemiBold.woff2") format("woff2");
   font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter 24pt";
+  src: url("..//fonts/inter/Inter28pt-Bold.woff2") format("woff2");
+  font-weight: bold;
   font-style: normal;
   font-display: swap;
 }
