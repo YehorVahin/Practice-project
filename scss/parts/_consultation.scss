@@ -23,6 +23,13 @@
     display: flex;
     justify-content: center;
     gap: 20px;
+    padding: 0;
+    list-style: none;
+  }
+  // роздільник «·» лише між посиланнями: усього дві крапки на три пункти
+  &__item:not(:last-child)::after {
+    content: "·";
+    margin-left: 20px;
   }
   &__item a {
     text-decoration: none;

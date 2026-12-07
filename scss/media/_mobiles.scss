@@ -1,102 +1,71 @@
-@media (max-width: 767px) {
-  .container,
-  .services,
+@use "../vars" as *;
+@media (max-width: $bp-mobile) {
   .header {
-    padding-inline: 20px;
+    padding: 8px 12px;
   }
-  .button,
-  .secondary__button {
-    min-height: 44px;
+  .header__burger {
+    margin-right: 12px;
   }
-  .header {
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-    text-align: center;
-  }
-
   .header_menu {
-    order: 0;
-    flex: 0 0 auto;
-    width: 100%;
+    right: 12px;
   }
 
-  .menu {
-    gap: 4px 16px;
-  }
-
-  .header > .button {
-    width: 100%;
-    max-width: 360px;
-  }
   .hero {
-    min-height: 0;
-    height: auto;
+    padding: 120px 16px;
+    background-color: $secondary-default-bg;
   }
-
   .hero__container {
-    padding-block: 40px;
+    padding: 0;
+    background-color: transparent;
+  }
+  .hero__title {
+    font-size: 36px;
+  }
+  .hero__description {
+    font-size: 18px;
   }
 
-  .hero__buttons {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .hero__buttons .button,
-  .hero__buttons .secondary__button {
-    width: 100%;
-  }
   .about {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 24px;
+    margin: 0;
+    padding: 72px 16px;
+    background-color: $footer-bg;
   }
 
-  .about__image {
-    flex: none;
-    width: 100%;
-    max-width: 100%;
-    max-height: 380px;
-  }
-
-  .about__description br {
-    display: none;
+  .services {
+    padding: 48px 12px;
+    gap: 20px;
   }
   .services__list {
-    grid-template-columns: 1fr;
-    gap: 16px;
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .services__item .secondary__button {
-    width: 100%;
+  .reviews {
+    margin: 48px 0;
+    padding: 64px 16px;
   }
-  .reviews__list {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-  .consultation > div {
-    flex-direction: column;
-    gap: 24px;
+  .reviews__item {
+    flex-basis: 100%;
+    min-width: 0;
   }
 
-  .consultation__text,
+  .faq {
+    margin: 48px 0;
+    padding: 64px 16px;
+  }
+
+  .consultation {
+    padding: 64px 16px;
+  }
+  .consultation__text {
+    padding: 64px 0;
+  }
+  .consultation__title {
+    font-size: 36px;
+  }
+  .consultation__description {
+    font-size: 24px;
+  }
   .consultation__button {
-    flex: none;
-    width: 100%;
-  }
-
-  .consultation__button .secondary__button {
-    width: 100%;
-  }
-}
-@media (max-width: 479px) {
-  .hero__title {
-    font-size: 1.875rem;
-  }
-
-  .footer__main {
-    grid-template-columns: 1fr;
-    gap: 24px;
+    align-items: stretch;
   }
 }

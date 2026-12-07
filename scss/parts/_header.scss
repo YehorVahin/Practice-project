@@ -9,6 +9,10 @@
     color: $dark-text-color;
     line-height: 140%;
   }
+  &__toggle,
+  &__burger {
+    display: none;
+  }
 }
 .menu {
   display: flex;
