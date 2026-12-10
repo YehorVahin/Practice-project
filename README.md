@@ -104,3 +104,7 @@ npx sass scss/style.scss css/style.css --source-map
 Не перевірялося: Safari, Firefox, реальні пристрої, валідація W3C.
 
 Відоме обмеження: на ширині 1025–1200 px працює десктопна сітка, і картки послуг стискаються (близько 232 px на 1025 px).
+
+Сторінка сайту
+
+https://yehorvahin.github.io/Practice-project/
