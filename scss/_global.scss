@@ -39,6 +39,7 @@ body {
   border-radius: 8px;
   color: $button-text-color;
   cursor: pointer;
+  text-decoration: none;
 }
 .secondary__button {
   padding: 12px;
@@ -49,4 +50,5 @@ body {
   font-size: 16px;
   color: $dark-text-color;
   cursor: pointer;
+  text-decoration: none;
 }

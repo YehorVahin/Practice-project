@@ -1,0 +1,53 @@
+@use "../vars" as *;
+.booking {
+  box-sizing: border-box;
+  width: min(440px, calc(100vw - 32px));
+  padding: 40px 24px 24px;
+  background-color: $footer-bg;
+  border: 1px solid $light-border-color;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px -4px rgba(0, 0, 0, 0.14);
+  color: $dark-text-color;
+  text-align: center;
+  &::backdrop {
+    background-color: rgba(47, 58, 50, 0.45);
+  }
+  &__close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 8px;
+    font-size: 28px;
+    line-height: 1;
+    color: $border-color;
+    cursor: pointer;
+  }
+  &__title {
+    margin: 0 0 8px;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+  }
+  &__text {
+    margin: 0 0 24px;
+    line-height: 140%;
+    color: $border-color;
+  }
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@supports not selector(:popover-open) {
+  .booking {
+    display: none;
+  }
+}
